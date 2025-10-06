@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   id="flag-icons-gb"
+   viewBox="0 0 640 480"
+   version="1.1"
+   sodipodi:docname="gb_bw.svg"
+   inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs5" />
+  <sodipodi:namedview
+     id="namedview5"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.0886498"
+     inkscape:cx="358.24193"
+     inkscape:cy="298.99422"
+     inkscape:window-width="1920"
+     inkscape:window-height="974"
+     inkscape:window-x="-11"
+     inkscape:window-y="-11"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="flag-icons-gb" />
+  <path
+     d="M 241,480 V 360.16797 L 81,480 Z"
+     style=""
+     id="path39" />
+  <path
+     d="M 560,480 401,361.41211 V 480 Z"
+     style=""
+     id="path38" />
+  <path
+     d="M 640,62 508.60352,160 H 640 Z"
+     style=""
+     id="path37" />
+  <path
+     d="M 241,123.13867 V 0 H 75 Z"
+     style=""
+     id="path31" />
+  <path
+     d="M 401,119.92188 562,0 H 401 Z"
+     style=""
+     id="path25" />
+  <path
+     d="M 506.51758,320 640,419 v -99 z"
+     style=""
+     id="path18" />
+  <path
+     d="M 134.26953,320 H 0 v 100 z"
+     style=""
+     id="path10" />
+  <path
+     d="M 128.89844,160 0,64 v 96 z"
+     style=""
+     id="path7" />
+  <path
+     d="m 401,160 h 31.05859 L 640,3 V 0 H 590 L 401,141.03125 Z"
+     style=""
+     id="path24" />
+  <path
+     d="M 422.11133,320 640,480 V 440 L 476.98047,320 Z"
+     style=""
+     id="path17" />
+  <path
+     d="M 214.52539,320 0,480 H 54 L 241,339.75 V 320 Z"
+     style=""
+     id="path11" />
+  <path
+     d="m 0,0 v 42 l 157.62695,118 h 59.64649 z"
+     style=""
+     id="path6" />
+  <path
+     d="m 401,289 h 33.86719 L 424,281 h -23 z"
+     style=""
+     id="path36" />
+  <path
+     d="m 369,281 v 8 h 10.89453 z"
+     style=""
+     id="path35" />
+  <path
+     d="m 369,281 10.89453,8 H 401 v -8 z"
+     style=""
+     id="path34" />
+  <path
+     d="m 273,193 h -32 v 96 h 32 z"
+     style=""
+     id="path33" />
+  <path
+     d="m 273,193 v 96 h 96 v -96 z"
+     style=""
+     id="path32" />
+  <path
+     d="M 290.69141,160 273,146.87695 V 160 Z"
+     style=""
+     id="path30" />
+  <path
+     d="M 347.19336,160 H 290.69141 L 319,181 Z"
+     style=""
+     id="path29" />
+  <path
+     d="M 347.19336,160 319,181 290.69141,160 H 273 v 33 h 96 v -33 z"
+     style=""
+     id="path28" />
+  <path
+     d="M 369,143.75781 V 0 H 273 V 146.87695 L 290.69141,160 h 56.50195 z"
+     style=""
+     id="path27" />
+  <path
+     d="M 369,143.75781 347.19336,160 H 369 Z"
+     style=""
+     id="path26" />
+  <path
+     d="M 401,240.25391 464.35742,193 H 401 Z"
+     style=""
+     id="path23" />
+  <path
+     d="m 401,241.74219 v -1.48828 L 400,241 Z"
+     style=""
+     id="path22" />
+  <path
+     d="M 401,241.74219 400,241 l 1,-0.74609 V 193 h -32 v 88 h 32 z"
+     style=""
+     id="path21" />
+  <path
+     d="M 464.71875,289 H 640 V 193 H 464.35742 L 401,240.25391 v 1.48828 z"
+     style=""
+     id="path20" />
+  <path
+     d="M 464.71875,289 401,241.74219 V 281 h 23 l 10.86719,8 z"
+     style=""
+     id="path19" />
+  <path
+     d="M 345.47461,320 369,337.54492 V 320 Z"
+     style=""
+     id="path16" />
+  <path
+     d="M 294.63086,320 273,336.20117 V 480 h 96 V 337.54492 L 345.47461,320 Z"
+     style=""
+     id="path15" />
+  <path
+     d="m 294.63086,320 h 50.84375 L 320,301 Z"
+     style=""
+     id="path14" />
+  <path
+     d="m 273,320 v 16.20117 L 294.63086,320 Z"
+     style=""
+     id="path13" />
+  <path
+     d="m 273,320 h 21.63086 L 320,301 345.47461,320 H 369 v -31 h -96 z"
+     style=""
+     id="path12" />
+  <path
+     d="M 173.20703,193 H 0 v 96 H 175.89258 L 239,242 Z"
+     style=""
+     id="path9" />
+  <path
+     d="M 173.20703,193 239,242 175.89258,289 H 241 v -96 z"
+     style=""
+     id="path8" />
+</svg>
